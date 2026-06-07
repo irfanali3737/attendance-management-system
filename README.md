@@ -81,7 +81,7 @@ The Attendance Management System is a web-based application developed using Djan
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/attendance-management-system.git
+git clone https://github.com/irfanali3737/attendance-management-system.git
 cd attendance-management-system
 ```
 
